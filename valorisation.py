@@ -109,6 +109,31 @@ SECTEURS = {
     "MS": "Finance",
     "V": "Finance",
     "MA": "Finance",
+    "LMT": "Défense",
+    "RTX": "Défense",
+    "NOC": "Défense",
+    "GD": "Défense",
+    "LHX": "Défense",
+    "HII": "Défense",
+    "LDOS": "Défense",
+    "BAH": "Défense",
+    "TXT": "Défense",
+    "HWM": "Défense",
+    "TDG": "Défense",
+    "CW": "Défense",
+    "BWXT": "Défense",
+    "CACI": "Défense",
+    "KTOS": "Défense",
+    "AVAV": "Défense",
+    "MRCY": "Défense",
+    "DRS": "Défense",
+    "RKLB": "Défense",
+    "SAIC": "Défense",
+    "CAE.TO": "Défense",
+    "MDA.TO": "Défense",
+    "MAL.TO": "Défense",
+    "CGY.TO": "Défense",
+    "BBD-B.TO": "Défense",
 }
 
 # secteur -> (nom de la méthode, champ Yahoo Finance)
@@ -117,6 +142,7 @@ METHODES = {
     "Énergie": ("VE/BAIIA", "enterpriseToEbitda"),
     "Technologie": ("C/B prévisionnel", "forwardPE"),
     "Finance": ("C/B", "trailingPE"),
+    "Défense": ("C/B prévisionnel", "forwardPE"),
 }
 MIN_PAIRS = 5          # nombre minimal de comparables valides pour calculer une médiane
 MAX_MULTIPLE = 200     # au-delà, on considère la donnée aberrante
