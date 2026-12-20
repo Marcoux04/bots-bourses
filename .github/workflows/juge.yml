@@ -1,0 +1,23 @@
+name: Juge
+on:
+  schedule:
+    - cron: "17 12 * * 1-5"   # lun-ven, 12 h 17 UTC (apres les autres bots)
+  workflow_dispatch:          # bouton "Run workflow"
+permissions:
+  contents: write
+jobs:
+  nouvelles:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install yfinance pandas
+      - run: python juge.py
+      - run: |
+          git config user.name "bot-juge"
+          git config user.email "bot-juge@users.noreply.github.com"
+          git add juge.csv
+          git diff --cached --quiet || (git commit -m "Juge" && git pull --rebase && git push)
