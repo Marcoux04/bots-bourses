@@ -54,73 +54,73 @@ CSU.TO,C/B prévisionnel,14.9,18.24
 GIB-A.TO,C/B prévisionnel,11.33,18.24
 OTEX.TO,C/B prévisionnel,5.17,18.24
 DSG.TO,C/B prévisionnel,26.96,18.24
-KXS.TO,C/B prévisionnel,32.19,18.24
+KXS.TO,C/B prévisionnel,32.27,18.24
 CLS.TO,C/B prévisionnel,11.24,18.24
 BB.TO,C/B prévisionnel,55.59,18.24
 LSPD.TO,C/B prévisionnel,9.55,18.24
 DCBO.TO,C/B prévisionnel,18.24,18.24
-MSFT,C/B prévisionnel,18.66,18.24
+MSFT,C/B prévisionnel,18.68,18.24
 AAPL,C/B prévisionnel,31.95,18.24
 NVDA,C/B prévisionnel,8.5,18.24
-GOOGL,C/B prévisionnel,18.33,18.24
+GOOGL,C/B prévisionnel,18.35,18.24
 AMZN,C/B prévisionnel,24.19,18.24
 META,C/B prévisionnel,20.04,18.24
 AVGO,C/B prévisionnel,12.74,18.24
-AMD,C/B prévisionnel,29.13,18.24
+AMD,C/B prévisionnel,29.07,18.24
 TSM,C/B prévisionnel,15.16,18.24
 ASML,C/B prévisionnel,22.41,18.24
 ORCL,C/B prévisionnel,11.1,18.24
 CRM,C/B prévisionnel,9.79,18.24
 ADBE,C/B prévisionnel,6.66,18.24
 MU,C/B prévisionnel,3.91,18.24
-PLTR,C/B prévisionnel,80.26,18.24
-RY.TO,C/B,16.27,16.73
-TD.TO,C/B,15.59,16.73
-BMO.TO,C/B,16.73,16.73
-BNS.TO,C/B,13.96,16.73
-CM.TO,C/B,14.0,16.73
-NA.TO,C/B,16.44,16.73
-EQB.TO,C/B,130.04,16.73
-MFC.TO,C/B,16.46,16.73
-SLF.TO,C/B,18.19,16.73
-GWO.TO,C/B,18.85,16.73
-IAG.TO,C/B,19.82,16.73
-IFC.TO,C/B,17.42,16.73
-FFH.TO,C/B,10.72,16.73
-DFY.TO,C/B,36.9,16.73
-BN.TO,C/B,42.86,16.73
-BAM.TO,C/B,17.79,16.73
-POW.TO,C/B,20.64,16.73
-IGM.TO,C/B,14.8,16.73
-X.TO,C/B,30.09,16.73
-JPM,C/B,12.62,16.73
-BAC,C/B,11.01,16.73
-GS,C/B,11.83,16.73
-MS,C/B,13.34,16.73
-V,C/B,34.39,16.73
-MA,C/B,34.26,16.73
-LMT,C/B prévisionnel,18.03,22.71
-RTX,C/B prévisionnel,24.92,22.71
-NOC,C/B prévisionnel,18.73,22.71
-GD,C/B prévisionnel,19.35,22.71
-LHX,C/B prévisionnel,19.34,22.71
-HII,C/B prévisionnel,15.03,22.71
-LDOS,C/B prévisionnel,11.76,22.71
-BAH,C/B prévisionnel,15.86,22.71
-TXT,C/B prévisionnel,11.64,22.71
-HWM,C/B prévisionnel,36.16,22.71
-TDG,C/B prévisionnel,22.54,22.71
-CW,C/B prévisionnel,28.13,22.71
-BWXT,C/B prévisionnel,26.09,22.71
-CACI,C/B prévisionnel,18.82,22.71
-KTOS,C/B prévisionnel,30.07,22.71
-AVAV,C/B prévisionnel,31.15,22.71
-MRCY,C/B prévisionnel,36.59,22.71
-DRS,C/B prévisionnel,24.29,22.71
+PLTR,C/B prévisionnel,79.6,18.24
+RY.TO,C/B,16.27,16.61
+TD.TO,C/B,15.59,16.61
+BMO.TO,C/B,16.61,16.61
+BNS.TO,C/B,13.96,16.61
+CM.TO,C/B,14.2,16.61
+NA.TO,C/B,16.44,16.61
+EQB.TO,C/B,130.04,16.61
+MFC.TO,C/B,16.46,16.61
+SLF.TO,C/B,18.19,16.61
+GWO.TO,C/B,18.85,16.61
+IAG.TO,C/B,19.82,16.61
+IFC.TO,C/B,17.44,16.61
+FFH.TO,C/B,11.06,16.61
+DFY.TO,C/B,36.9,16.61
+BN.TO,C/B,42.86,16.61
+BAM.TO,C/B,18.05,16.61
+POW.TO,C/B,20.64,16.61
+IGM.TO,C/B,14.8,16.61
+X.TO,C/B,30.09,16.61
+JPM,C/B,12.62,16.61
+BAC,C/B,11.01,16.61
+GS,C/B,11.83,16.61
+MS,C/B,13.34,16.61
+V,C/B,34.76,16.61
+MA,C/B,34.26,16.61
+LMT,C/B prévisionnel,18.03,22.76
+RTX,C/B prévisionnel,24.92,22.76
+NOC,C/B prévisionnel,18.73,22.76
+GD,C/B prévisionnel,19.35,22.76
+LHX,C/B prévisionnel,19.34,22.76
+HII,C/B prévisionnel,15.03,22.76
+LDOS,C/B prévisionnel,11.8,22.76
+BAH,C/B prévisionnel,15.86,22.76
+TXT,C/B prévisionnel,11.64,22.76
+HWM,C/B prévisionnel,36.16,22.76
+TDG,C/B prévisionnel,22.65,22.76
+CW,C/B prévisionnel,28.13,22.76
+BWXT,C/B prévisionnel,26.09,22.76
+CACI,C/B prévisionnel,18.82,22.76
+KTOS,C/B prévisionnel,30.07,22.76
+AVAV,C/B prévisionnel,29.67,22.76
+MRCY,C/B prévisionnel,36.59,22.76
+DRS,C/B prévisionnel,24.26,22.76
 RKLB,C/B prévisionnel,,
-SAIC,C/B prévisionnel,12.97,22.71
-CAE.TO,C/B prévisionnel,27.7,22.71
-MDA.TO,C/B prévisionnel,25.15,22.71
-MAL.TO,C/B prévisionnel,22.88,22.71
-CGY.TO,C/B prévisionnel,13.73,22.71
-BBD-B.TO,C/B prévisionnel,24.25,22.71
+SAIC,C/B prévisionnel,12.97,22.76
+CAE.TO,C/B prévisionnel,27.7,22.76
+MDA.TO,C/B prévisionnel,24.94,22.76
+MAL.TO,C/B prévisionnel,22.88,22.76
+CGY.TO,C/B prévisionnel,13.73,22.76
+BBD-B.TO,C/B prévisionnel,24.25,22.76
