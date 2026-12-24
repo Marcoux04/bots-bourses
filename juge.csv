@@ -1,117 +1,117 @@
 ﻿Rang,Rang secteur,Symbole,Compagnie,Secteur,Score,Verdict,Explication
-1,1,SU.TO,Suncor,Énergie,0.88,Favorable,Nouvelles positives ; cours +22% sur 6 mois ; multiple 5.0 vs 7.2 pour le secteur (+44%) ; cible des analystes +22% vs cours actuel. Écart plafonné dans le calcul.
-2,2,CVE.TO,Cenovus,Énergie,0.88,Favorable,Nouvelles positives ; cours +5% sur 6 mois ; multiple 4.3 vs 7.2 pour le secteur (+68%) ; cible des analystes +38% vs cours actuel. Écart plafonné dans le calcul.
-3,1,AVGO,Broadcom,Technologie,0.79,Favorable,Nouvelles positives ; cours -3% sur 6 mois ; multiple 12.7 vs 18.2 pour le secteur (+43%) ; cible des analystes +26% vs cours actuel. Écart plafonné dans le calcul.
-4,1,BTO.TO,B2Gold,Mines,0.77,Favorable,Nouvelles neutres ; cours +15% sur 6 mois ; multiple 4.3 vs 10.0 pour le secteur (+130%) ; cible des analystes +44% vs cours actuel. Écart plafonné dans le calcul.
-5,1,TXT,Textron,Défense,0.75,Favorable,Nouvelles positives ; cours -10% sur 6 mois ; multiple 11.6 vs 22.8 pour le secteur (+96%) ; cible des analystes +25% vs cours actuel. Écart plafonné dans le calcul.
-6,2,HII,Huntington Ingalls,Défense,0.73,Favorable,Nouvelles positives ; cours +11% sur 6 mois ; multiple 15.0 vs 22.8 pour le secteur (+51%) ; cible des analystes +12% vs cours actuel. Écart plafonné dans le calcul.
-7,2,IMG.TO,IAMGOLD,Mines,0.72,Favorable,Nouvelles neutres ; cours +3% sur 6 mois ; multiple 6.3 vs 10.0 pour le secteur (+59%) ; cible des analystes +36% vs cours actuel. Écart plafonné dans le calcul.
-8,3,WCP.TO,Whitecap,Énergie,0.72,Favorable,Nouvelles neutres ; cours +3% sur 6 mois ; multiple 4.9 vs 7.2 pour le secteur (+47%) ; cible des analystes +40% vs cours actuel. Écart plafonné dans le calcul.
-9,2,CRM,Salesforce,Technologie,0.71,Favorable,Nouvelles neutres ; cours +2% sur 6 mois ; multiple 9.8 vs 18.2 pour le secteur (+86%) ; cible des analystes +58% vs cours actuel. Écart plafonné dans le calcul.
-10,3,MU,Micron,Technologie,0.7,Favorable,Nouvelles positives ; cours -29% sur 6 mois ; multiple 3.9 vs 18.2 pour le secteur (+366%) ; cible des analystes +62% vs cours actuel. Écart plafonné dans le calcul.
-11,3,CGY.TO,Calian,Défense,0.7,Favorable,Nouvelles neutres ; cours -0% sur 6 mois ; multiple 13.7 vs 22.8 pour le secteur (+66%) ; cible des analystes +35% vs cours actuel. Écart plafonné dans le calcul.
-12,4,TVE.TO,Tamarack Valley,Énergie,0.69,Favorable,Nouvelles neutres ; cours -1% sur 6 mois ; multiple 5.5 vs 7.2 pour le secteur (+31%) ; cible des analystes +38% vs cours actuel. Écart plafonné dans le calcul.
-13,5,OXY,Occidental,Énergie,0.69,Favorable,Nouvelles neutres ; cours -2% sur 6 mois ; multiple 4.6 vs 7.2 pour le secteur (+56%) ; cible des analystes +36% vs cours actuel. Écart plafonné dans le calcul.
-14,6,BTE.TO,Baytex,Énergie,0.69,Favorable,Nouvelles neutres ; cours -3% sur 6 mois ; multiple 3.7 vs 7.2 pour le secteur (+92%) ; cible des analystes +56% vs cours actuel. Écart plafonné dans le calcul.
-15,4,SAIC,SAIC,Défense,0.68,Favorable,Nouvelles neutres ; cours +47% sur 6 mois ; multiple 13.0 vs 22.8 pour le secteur (+75%) ; cible des analystes +13% vs cours actuel. Écart plafonné dans le calcul.
-16,5,LMT,Lockheed Martin,Défense,0.68,Favorable,Nouvelles positives ; cours +19% sur 6 mois ; multiple 18.0 vs 22.8 pour le secteur (+26%) ; cible des analystes +8% vs cours actuel.
-17,7,COP,ConocoPhillips,Énergie,0.66,Favorable,Nouvelles neutres ; cours +23% sur 6 mois ; multiple 5.6 vs 7.2 pour le secteur (+29%) ; cible des analystes +17% vs cours actuel.
-18,6,LDOS,Leidos,Défense,0.66,Favorable,Nouvelles neutres ; cours +30% sur 6 mois ; multiple 11.8 vs 22.8 pour le secteur (+93%) ; cible des analystes +11% vs cours actuel. Écart plafonné dans le calcul.
-19,1,GS,Goldman Sachs,Finance,0.66,Favorable,Nouvelles positives ; cours -25% sur 6 mois ; multiple 11.8 vs 16.6 pour le secteur (+40%) ; cible des analystes +23% vs cours actuel. Écart plafonné dans le calcul.
-20,3,ABX.TO,Barrick,Mines,0.64,Favorable,Nouvelles neutres ; cours -10% sur 6 mois ; multiple 6.7 vs 10.0 pour le secteur (+50%) ; cible des analystes +29% vs cours actuel. Écart plafonné dans le calcul.
-21,4,EDV.TO,Endeavour,Mines,0.63,Favorable,Nouvelles neutres ; cours -13% sur 6 mois ; multiple 5.5 vs 10.0 pour le secteur (+81%) ; cible des analystes +32% vs cours actuel. Écart plafonné dans le calcul.
-22,4,GIB-A.TO,CGI,Technologie,0.62,Favorable,Nouvelles neutres ; cours +34% sur 6 mois ; multiple 11.3 vs 18.2 pour le secteur (+61%) ; cible des analystes +7% vs cours actuel. Écart plafonné dans le calcul.
-23,7,CACI,CACI International,Défense,0.61,Favorable,Nouvelles positives ; cours +56% sur 6 mois ; multiple 18.8 vs 22.8 pour le secteur (+21%) ; cible des analystes +3% vs cours actuel.
-24,5,CSU.TO,Constellation Software,Technologie,0.6,Favorable,Nouvelles neutres ; cours +1% sur 6 mois ; multiple 14.9 vs 18.2 pour le secteur (+22%) ; cible des analystes +51% vs cours actuel. Écart plafonné dans le calcul.
-25,8,EOG,EOG Resources,Énergie,0.6,Favorable,Nouvelles neutres ; cours +10% sur 6 mois ; multiple 4.7 vs 7.2 pour le secteur (+52%) ; cible des analystes +15% vs cours actuel. Écart plafonné dans le calcul.
-26,2,JPM,JPMorgan,Finance,0.58,Favorable,Nouvelles neutres ; cours -6% sur 6 mois ; multiple 12.6 vs 16.6 pour le secteur (+32%) ; cible des analystes +21% vs cours actuel. Écart plafonné dans le calcul.
-27,5,TECK-B.TO,Teck,Mines,0.58,Favorable,Nouvelles neutres ; cours -25% sur 6 mois ; multiple 5.5 vs 10.0 pour le secteur (+83%) ; cible des analystes +35% vs cours actuel. Écart plafonné dans le calcul.
-28,6,K.TO,Kinross,Mines,0.56,Favorable,Nouvelles neutres ; cours -28% sur 6 mois ; multiple 5.5 vs 10.0 pour le secteur (+81%) ; cible des analystes +82% vs cours actuel. Écart plafonné dans le calcul.
-29,6,ORCL,Oracle,Technologie,0.55,Favorable,Nouvelles neutres ; cours -34% sur 6 mois ; multiple 11.1 vs 18.2 pour le secteur (+64%) ; cible des analystes +69% vs cours actuel. Écart plafonné dans le calcul.
-30,3,FFH.TO,Fairfax,Finance,0.54,Favorable,Nouvelles neutres ; cours +31% sur 6 mois ; multiple 11.1 vs 16.6 pour le secteur (+50%) ; cible des analystes -1% vs cours actuel. Écart plafonné dans le calcul.
-31,8,GD,General Dynamics,Défense,0.53,Favorable,Nouvelles positives ; cours +7% sur 6 mois ; multiple 19.4 vs 22.8 pour le secteur (+18%) ; cible des analystes +11% vs cours actuel.
-32,9,PEY.TO,Peyto,Énergie,0.52,Favorable,Nouvelles neutres ; cours +2% sur 6 mois ; multiple 5.1 vs 7.2 pour le secteur (+42%) ; cible des analystes +11% vs cours actuel. Écart plafonné dans le calcul.
-33,7,CS.TO,Capstone Copper,Mines,0.5,Favorable,Nouvelles neutres ; cours -39% sur 6 mois ; multiple 7.9 vs 10.0 pour le secteur (+26%) ; cible des analystes +86% vs cours actuel. Écart plafonné dans le calcul.
-34,8,EQX.TO,Equinox Gold,Mines,0.49,Favorable,Nouvelles neutres ; cours -7% sur 6 mois ; multiple 8.6 vs 10.0 pour le secteur (+17%) ; cible des analystes +78% vs cours actuel. Écart plafonné dans le calcul.
-35,9,BAH,Booz Allen Hamilton,Défense,0.47,Favorable,Nouvelles neutres ; cours +62% sur 6 mois ; multiple 15.9 vs 22.8 pour le secteur (+44%) ; cible des analystes -8% vs cours actuel. Écart plafonné dans le calcul.
-36,4,BAC,Bank of America,Finance,0.47,Favorable,Nouvelles négatives ; cours -17% sur 6 mois ; multiple 11.0 vs 16.6 pour le secteur (+51%) ; cible des analystes +30% vs cours actuel. Écart plafonné dans le calcul.
-37,7,TSM,TSMC,Technologie,0.46,Favorable,Nouvelles neutres ; cours -23% sur 6 mois ; multiple 15.2 vs 18.2 pour le secteur (+20%) ; cible des analystes +65% vs cours actuel. Écart plafonné dans le calcul.
-38,10,NOC,Northrop Grumman,Défense,0.45,Favorable,Nouvelles neutres ; cours +9% sur 6 mois ; multiple 18.7 vs 22.8 pour le secteur (+22%) ; cible des analystes +12% vs cours actuel.
-39,5,MS,Morgan Stanley,Finance,0.44,Favorable,Nouvelles neutres ; cours -25% sur 6 mois ; multiple 13.3 vs 16.6 pour le secteur (+25%) ; cible des analystes +24% vs cours actuel.
-40,8,ADBE,Adobe,Technologie,0.42,Favorable,Nouvelles négatives ; cours +4% sur 6 mois ; multiple 6.7 vs 18.2 pour le secteur (+174%) ; cible des analystes +15% vs cours actuel. Écart plafonné dans le calcul.
-41,9,LSPD.TO,Lightspeed,Technologie,0.41,Favorable,Nouvelles négatives ; cours +2% sur 6 mois ; multiple 9.6 vs 18.2 pour le secteur (+91%) ; cible des analystes +15% vs cours actuel. Écart plafonné dans le calcul.
-42,10,NVDA,Nvidia,Technologie,0.4,Favorable,Nouvelles négatives ; cours -33% sur 6 mois ; multiple 8.5 vs 18.2 pour le secteur (+115%) ; cible des analystes +63% vs cours actuel. Écart plafonné dans le calcul.
-43,11,LHX,L3Harris,Défense,0.39,Favorable,Nouvelles neutres ; cours -8% sur 6 mois ; multiple 19.3 vs 22.8 pour le secteur (+18%) ; cible des analystes +19% vs cours actuel.
-44,11,MSFT,Microsoft,Technologie,0.37,Favorable,Nouvelles neutres ; cours +21% sur 6 mois ; multiple 18.7 vs 18.2 pour le secteur (-2%) ; cible des analystes +38% vs cours actuel. Écart plafonné dans le calcul.
-45,10,CNQ.TO,Canadian Natural,Énergie,0.35,Favorable,Nouvelles neutres ; cours +10% sur 6 mois ; multiple 6.5 vs 7.2 pour le secteur (+10%) ; cible des analystes +16% vs cours actuel.
-46,12,GOOGL,Alphabet,Technologie,0.34,Favorable,Nouvelles positives ; cours -21% sur 6 mois ; multiple 18.4 vs 18.2 pour le secteur (-1%) ; cible des analystes +35% vs cours actuel. Écart plafonné dans le calcul.
-47,13,META,Meta,Technologie,0.32,Favorable,Nouvelles positives ; cours +25% sur 6 mois ; multiple 20.0 vs 18.2 pour le secteur (-9%) ; cible des analystes +16% vs cours actuel.
-48,9,HBM.TO,Hudbay,Mines,0.32,Favorable,Nouvelles neutres ; cours -31% sur 6 mois ; multiple 8.9 vs 10.0 pour le secteur (+13%) ; cible des analystes +60% vs cours actuel. Écart plafonné dans le calcul.
-49,6,MFC.TO,Manuvie,Finance,0.32,Favorable,Nouvelles positives ; cours +2% sur 6 mois ; multiple 16.5 vs 16.6 pour le secteur (+1%) ; cible des analystes +15% vs cours actuel.
-50,10,DPM.TO,DPM Metals,Mines,0.32,Favorable,Nouvelles neutres ; cours -1% sur 6 mois ; multiple 9.8 vs 10.0 pour le secteur (+2%) ; cible des analystes +53% vs cours actuel. Écart plafonné dans le calcul.
-51,11,LUN.TO,Lundin Mining,Mines,0.3,Favorable,Nouvelles positives ; cours -30% sur 6 mois ; multiple 10.0 vs 10.0 pour le secteur (+0%) ; cible des analystes +49% vs cours actuel. Écart plafonné dans le calcul.
-52,11,CVX,Chevron,Énergie,0.27,Favorable,Nouvelles neutres ; cours +18% sur 6 mois ; multiple 7.2 vs 7.2 pour le secteur (+0%) ; cible des analystes +18% vs cours actuel.
-53,7,BMO.TO,BMO,Finance,0.27,Favorable,Nouvelles positives ; cours -13% sur 6 mois ; multiple 16.6 vs 16.6 pour le secteur (+0%) ; cible des analystes +19% vs cours actuel.
-54,8,IGM.TO,IGM,Finance,0.26,Favorable,Nouvelles neutres ; cours +8% sur 6 mois ; multiple 14.8 vs 16.6 pour le secteur (+12%) ; cible des analystes +6% vs cours actuel.
-55,12,MAL.TO,Magellan Aerospace,Défense,0.25,Favorable,Nouvelles neutres ; cours +25% sur 6 mois ; multiple 22.9 vs 22.8 pour le secteur (-1%) ; cible des analystes +14% vs cours actuel.
-56,9,BNS.TO,Scotia,Finance,0.22,Neutre,Nouvelles négatives ; cours -8% sur 6 mois ; multiple 14.0 vs 16.6 pour le secteur (+19%) ; cible des analystes +16% vs cours actuel.
-57,12,ELD.TO,Eldorado,Mines,0.2,Neutre,Nouvelles neutres ; cours -7% sur 6 mois ; multiple 10.5 vs 10.0 pour le secteur (-5%) ; cible des analystes +37% vs cours actuel. Écart plafonné dans le calcul.
-58,10,CM.TO,CIBC,Finance,0.2,Neutre,Nouvelles négatives ; cours -7% sur 6 mois ; multiple 14.2 vs 16.6 pour le secteur (+17%) ; cible des analystes +16% vs cours actuel.
-59,13,RTX,RTX,Défense,0.2,Neutre,Nouvelles positives ; cours +11% sur 6 mois ; multiple 24.9 vs 22.8 pour le secteur (-9%) ; cible des analystes +11% vs cours actuel.
-60,12,XOM,Exxon Mobil,Énergie,0.2,Neutre,Nouvelles positives ; cours +13% sur 6 mois ; multiple 8.4 vs 7.2 pour le secteur (-15%) ; cible des analystes +18% vs cours actuel.
-61,11,TD.TO,Banque TD,Finance,0.19,Neutre,Nouvelles neutres ; cours -8% sur 6 mois ; multiple 15.6 vs 16.6 pour le secteur (+7%) ; cible des analystes +15% vs cours actuel.
-62,13,NTR.TO,Nutrien,Mines,0.16,Neutre,Nouvelles neutres ; cours +8% sur 6 mois ; multiple 10.5 vs 10.0 pour le secteur (-5%) ; cible des analystes +18% vs cours actuel.
-63,14,DRS,Leonardo DRS,Défense,0.13,Neutre,Nouvelles neutres ; cours -17% sur 6 mois ; multiple 24.3 vs 22.8 pour le secteur (-6%) ; cible des analystes +34% vs cours actuel. Écart plafonné dans le calcul.
-64,15,TDG,TransDigm,Défense,0.13,Neutre,Nouvelles neutres ; cours -4% sur 6 mois ; multiple 22.6 vs 22.8 pour le secteur (+0%) ; cible des analystes +14% vs cours actuel.
-65,12,SLF.TO,Sun Life,Finance,0.12,Neutre,Nouvelles positives ; cours -11% sur 6 mois ; multiple 18.2 vs 16.6 pour le secteur (-9%) ; cible des analystes +13% vs cours actuel.
-66,14,AGI.TO,Alamos,Mines,0.1,Neutre,Nouvelles neutres ; cours -5% sur 6 mois ; multiple 11.5 vs 10.0 pour le secteur (-13%) ; cible des analystes +50% vs cours actuel. Écart plafonné dans le calcul.
-67,15,AEM.TO,Agnico Eagle,Mines,0.09,Neutre,Nouvelles neutres ; cours +5% sur 6 mois ; multiple 11.2 vs 10.0 pour le secteur (-11%) ; cible des analystes +22% vs cours actuel.
-68,13,NA.TO,Banque Nationale,Finance,0.09,Neutre,Nouvelles neutres ; cours -7% sur 6 mois ; multiple 16.4 vs 16.6 pour le secteur (+1%) ; cible des analystes +11% vs cours actuel.
-69,14,AMZN,Amazon,Technologie,0.09,Neutre,Nouvelles positives ; cours +10% sur 6 mois ; multiple 24.2 vs 18.2 pour le secteur (-25%) ; cible des analystes +21% vs cours actuel.
-70,16,MDA.TO,MDA Space,Défense,0.08,Neutre,Nouvelles neutres ; cours -18% sur 6 mois ; multiple 24.9 vs 22.8 pour le secteur (-9%) ; cible des analystes +29% vs cours actuel.
-71,13,POU.TO,Paramount,Énergie,0.08,Neutre,Nouvelles neutres ; cours +14% sur 6 mois ; multiple 9.0 vs 7.2 pour le secteur (-20%) ; cible des analystes +28% vs cours actuel.
-72,14,IFC.TO,Intact,Finance,0.06,Neutre,Nouvelles neutres ; cours +1% sur 6 mois ; multiple 17.4 vs 16.6 pour le secteur (-5%) ; cible des analystes +11% vs cours actuel.
-73,15,BAM.TO,Brookfield Asset Mgmt,Finance,0.06,Neutre,Nouvelles neutres ; cours +10% sur 6 mois ; multiple 18.1 vs 16.6 pour le secteur (-8%) ; cible des analystes +11% vs cours actuel.
-74,17,BBD-B.TO,Bombardier,Défense,0.04,Neutre,Nouvelles neutres ; cours +9% sur 6 mois ; multiple 24.2 vs 22.8 pour le secteur (-6%) ; cible des analystes +7% vs cours actuel.
-75,16,MA,Mastercard,Finance,0.02,Neutre,Nouvelles positives ; cours +35% sur 6 mois ; multiple 34.3 vs 16.6 pour le secteur (-52%) ; cible des analystes +12% vs cours actuel. Écart plafonné dans le calcul.
-76,17,RY.TO,Banque Royale,Finance,-0.01,Neutre,Nouvelles négatives ; cours -9% sur 6 mois ; multiple 16.3 vs 16.6 pour le secteur (+2%) ; cible des analystes +16% vs cours actuel.
-77,18,BWXT,BWX Technologies,Défense,-0.02,Neutre,Nouvelles neutres ; cours -33% sur 6 mois ; multiple 26.1 vs 22.8 pour le secteur (-13%) ; cible des analystes +43% vs cours actuel. Écart plafonné dans le calcul.
-78,18,V,Visa,Finance,-0.04,Neutre,Nouvelles positives ; cours +32% sur 6 mois ; multiple 34.8 vs 16.6 pour le secteur (-52%) ; cible des analystes +6% vs cours actuel. Écart plafonné dans le calcul.
-79,19,CAE.TO,CAE,Défense,-0.04,Neutre,Nouvelles neutres ; cours +21% sur 6 mois ; multiple 27.7 vs 22.8 pour le secteur (-18%) ; cible des analystes +10% vs cours actuel.
-80,16,GMIN.TO,G Mining,Mines,-0.05,Neutre,Nouvelles neutres ; cours +11% sur 6 mois ; multiple 27.6 vs 10.0 pour le secteur (-64%) ; cible des analystes +40% vs cours actuel. Écart plafonné dans le calcul.
-81,17,WPM.TO,Wheaton,Mines,-0.06,Neutre,Nouvelles neutres ; cours +17% sur 6 mois ; multiple 30.4 vs 10.0 pour le secteur (-67%) ; cible des analystes +26% vs cours actuel. Écart plafonné dans le calcul.
-82,19,IAG.TO,iA Groupe financier,Finance,-0.07,Neutre,Nouvelles neutres ; cours +12% sur 6 mois ; multiple 19.8 vs 16.6 pour le secteur (-16%) ; cible des analystes +9% vs cours actuel.
-83,20,AVAV,AeroVironment,Défense,-0.09,Neutre,Nouvelles neutres ; cours -16% sur 6 mois ; multiple 29.7 vs 22.8 pour le secteur (-23%) ; cible des analystes +41% vs cours actuel. Écart plafonné dans le calcul.
-84,14,IMO.TO,Imperial Oil,Énergie,-0.1,Neutre,Nouvelles neutres ; cours +5% sur 6 mois ; multiple 7.8 vs 7.2 pour le secteur (-8%) ; cible des analystes -2% vs cours actuel.
-85,20,GWO.TO,Great-West,Finance,-0.1,Neutre,Nouvelles neutres ; cours +5% sur 6 mois ; multiple 18.9 vs 16.6 pour le secteur (-12%) ; cible des analystes +4% vs cours actuel.
-86,21,HWM,Howmet Aerospace,Défense,-0.1,Neutre,Nouvelles positives ; cours -11% sur 6 mois ; multiple 36.2 vs 22.8 pour le secteur (-37%) ; cible des analystes +20% vs cours actuel. Écart plafonné dans le calcul.
-87,18,OR.TO,OR Royalties,Mines,-0.11,Neutre,Nouvelles neutres ; cours +4% sur 6 mois ; multiple 27.1 vs 10.0 pour le secteur (-63%) ; cible des analystes +27% vs cours actuel. Écart plafonné dans le calcul.
-88,21,POW.TO,Power Corporation,Finance,-0.11,Neutre,Nouvelles neutres ; cours +6% sur 6 mois ; multiple 20.6 vs 16.6 pour le secteur (-20%) ; cible des analystes +11% vs cours actuel.
-89,15,SLB,SLB,Énergie,-0.12,Neutre,Nouvelles neutres ; cours -5% sur 6 mois ; multiple 10.4 vs 7.2 pour le secteur (-31%) ; cible des analystes +35% vs cours actuel. Écart plafonné dans le calcul.
-90,15,AMD,AMD,Technologie,-0.16,Neutre,Nouvelles neutres ; cours -6% sur 6 mois ; multiple 29.1 vs 18.2 pour le secteur (-37%) ; cible des analystes +27% vs cours actuel. Écart plafonné dans le calcul.
-91,22,X.TO,Groupe TMX,Finance,-0.16,Neutre,Nouvelles neutres ; cours +35% sur 6 mois ; multiple 30.1 vs 16.6 pour le secteur (-45%) ; cible des analystes +9% vs cours actuel. Écart plafonné dans le calcul.
-92,16,TPZ.TO,Topaz,Énergie,-0.16,Neutre,Nouvelles neutres ; cours -5% sur 6 mois ; multiple 13.6 vs 7.2 pour le secteur (-47%) ; cible des analystes +26% vs cours actuel. Écart plafonné dans le calcul.
-93,16,PLTR,Palantir,Technologie,-0.17,Neutre,Nouvelles neutres ; cours +61% sur 6 mois ; multiple 79.6 vs 18.2 pour le secteur (-77%) ; cible des analystes +8% vs cours actuel. Écart plafonné dans le calcul.
-94,22,KTOS,Kratos Defense,Défense,-0.17,Neutre,Nouvelles neutres ; cours -36% sur 6 mois ; multiple 30.1 vs 22.8 pour le secteur (-24%) ; cible des analystes +104% vs cours actuel. Écart plafonné dans le calcul.
-95,17,ENB.TO,Enbridge,Énergie,-0.18,Neutre,Nouvelles positives ; cours -10% sur 6 mois ; multiple 15.8 vs 7.2 pour le secteur (-54%) ; cible des analystes +13% vs cours actuel. Écart plafonné dans le calcul.
-96,17,SHOP.TO,Shopify,Technologie,-0.19,Neutre,Nouvelles positives ; cours +65% sur 6 mois ; multiple 69.1 vs 18.2 pour le secteur (-74%) ; cible des analystes -9% vs cours actuel. Écart plafonné dans le calcul.
-97,23,CW,Curtiss-Wright,Défense,-0.2,Neutre,Nouvelles neutres ; cours -34% sur 6 mois ; multiple 28.1 vs 22.8 pour le secteur (-19%) ; cible des analystes +21% vs cours actuel.
-98,19,FNV.TO,Franco-Nevada,Mines,-0.21,Neutre,Nouvelles neutres ; cours +19% sur 6 mois ; multiple 31.5 vs 10.0 pour le secteur (-68%) ; cible des analystes +10% vs cours actuel. Écart plafonné dans le calcul.
-99,23,DFY.TO,Definity,Finance,-0.22,Neutre,Nouvelles neutres ; cours -0% sur 6 mois ; multiple 36.9 vs 16.6 pour le secteur (-55%) ; cible des analystes +18% vs cours actuel. Écart plafonné dans le calcul.
-100,24,EQB.TO,EQB,Finance,-0.22,Neutre,Nouvelles neutres ; cours -16% sur 6 mois ; multiple 130.0 vs 16.6 pour le secteur (-87%) ; cible des analystes +26% vs cours actuel. Écart plafonné dans le calcul.
-101,18,KXS.TO,Kinaxis,Technologie,-0.22,Neutre,Nouvelles neutres ; cours +68% sur 6 mois ; multiple 32.3 vs 18.2 pour le secteur (-43%) ; cible des analystes +3% vs cours actuel. Écart plafonné dans le calcul.
-102,19,ASML,ASML,Technologie,-0.23,Neutre,Nouvelles négatives ; cours -27% sur 6 mois ; multiple 22.4 vs 18.2 pour le secteur (-19%) ; cible des analystes +40% vs cours actuel. Écart plafonné dans le calcul.
-103,20,FM.TO,First Quantum,Mines,-0.25,Défavorable,Nouvelles neutres ; cours -35% sur 6 mois ; multiple 14.9 vs 10.0 pour le secteur (-33%) ; cible des analystes +77% vs cours actuel. Écart plafonné dans le calcul.
-104,21,IVN.TO,Ivanhoe,Mines,-0.25,Défavorable,Nouvelles neutres ; cours -46% sur 6 mois ; multiple 91.0 vs 10.0 pour le secteur (-89%) ; cible des analystes +90% vs cours actuel. Écart plafonné dans le calcul.
-105,22,CCO.TO,Cameco,Mines,-0.25,Défavorable,Nouvelles neutres ; cours -36% sur 6 mois ; multiple 55.0 vs 10.0 pour le secteur (-82%) ; cible des analystes +66% vs cours actuel. Écart plafonné dans le calcul.
-106,23,LUG.TO,Lundin Gold,Mines,-0.26,Défavorable,Nouvelles neutres ; cours +23% sur 6 mois ; multiple 14.1 vs 10.0 pour le secteur (-29%) ; cible des analystes +2% vs cours actuel.
-107,18,KEY.TO,Keyera,Énergie,-0.27,Défavorable,Nouvelles neutres ; cours -2% sur 6 mois ; multiple 23.3 vs 7.2 pour le secteur (-69%) ; cible des analystes +14% vs cours actuel. Écart plafonné dans le calcul.
-108,20,AAPL,Apple,Technologie,-0.3,Défavorable,Nouvelles neutres ; cours +15% sur 6 mois ; multiple 31.9 vs 18.2 pour le secteur (-43%) ; cible des analystes +2% vs cours actuel. Écart plafonné dans le calcul.
-109,25,BN.TO,Brookfield,Finance,-0.3,Défavorable,Nouvelles neutres ; cours -5% sur 6 mois ; multiple 42.9 vs 16.6 pour le secteur (-61%) ; cible des analystes +12% vs cours actuel. Écart plafonné dans le calcul.
-110,19,PPL.TO,Pembina,Énergie,-0.31,Défavorable,Nouvelles neutres ; cours +13% sur 6 mois ; multiple 16.1 vs 7.2 pour le secteur (-55%) ; cible des analystes +2% vs cours actuel. Écart plafonné dans le calcul.
-111,21,BB.TO,BlackBerry,Technologie,-0.33,Défavorable,Nouvelles positives ; cours +60% sur 6 mois ; multiple 55.6 vs 18.2 pour le secteur (-67%) ; cible des analystes -23% vs cours actuel. Écart plafonné dans le calcul.
-112,20,TRP.TO,TC Energy,Énergie,-0.34,Défavorable,Nouvelles neutres ; cours +1% sur 6 mois ; multiple 17.1 vs 7.2 pour le secteur (-58%) ; cible des analystes +6% vs cours actuel. Écart plafonné dans le calcul.
-113,24,MRCY,Mercury Systems,Défense,-0.35,Défavorable,Nouvelles neutres ; cours -18% sur 6 mois ; multiple 36.6 vs 22.8 pour le secteur (-38%) ; cible des analystes +14% vs cours actuel. Écart plafonné dans le calcul.
+1,1,CRM,Salesforce,Technologie,0.85,Favorable,Nouvelles positives ; cours +0% sur 6 mois ; multiple 9.8 vs 18.2 pour le secteur (+86%) ; cible des analystes +59% vs cours actuel. Écart plafonné dans le calcul.
+2,1,BTO.TO,B2Gold,Mines,0.81,Favorable,Nouvelles neutres ; cours +23% sur 6 mois ; multiple 4.3 vs 10.0 pour le secteur (+130%) ; cible des analystes +43% vs cours actuel. Écart plafonné dans le calcul.
+3,2,IMG.TO,IAMGOLD,Mines,0.74,Favorable,Nouvelles neutres ; cours +9% sur 6 mois ; multiple 6.3 vs 10.0 pour le secteur (+59%) ; cible des analystes +33% vs cours actuel. Écart plafonné dans le calcul.
+4,2,MU,Micron,Technologie,0.72,Favorable,Nouvelles positives ; cours -27% sur 6 mois ; multiple 3.9 vs 18.2 pour le secteur (+366%) ; cible des analystes +68% vs cours actuel. Écart plafonné dans le calcul.
+5,1,CVE.TO,Cenovus,Énergie,0.72,Favorable,Nouvelles neutres ; cours +3% sur 6 mois ; multiple 4.3 vs 7.2 pour le secteur (+68%) ; cible des analystes +37% vs cours actuel. Écart plafonné dans le calcul.
+6,2,WCP.TO,Whitecap,Énergie,0.71,Favorable,Nouvelles neutres ; cours +3% sur 6 mois ; multiple 4.9 vs 7.2 pour le secteur (+47%) ; cible des analystes +39% vs cours actuel. Écart plafonné dans le calcul.
+7,3,ORCL,Oracle,Technologie,0.71,Favorable,Nouvelles positives ; cours -29% sur 6 mois ; multiple 11.1 vs 18.2 pour le secteur (+64%) ; cible des analystes +73% vs cours actuel. Écart plafonné dans le calcul.
+8,3,SU.TO,Suncor,Énergie,0.71,Favorable,Nouvelles neutres ; cours +21% sur 6 mois ; multiple 5.0 vs 7.2 pour le secteur (+44%) ; cible des analystes +20% vs cours actuel. Écart plafonné dans le calcul.
+9,4,ADBE,Adobe,Technologie,0.7,Favorable,Nouvelles positives ; cours +4% sur 6 mois ; multiple 6.7 vs 18.2 pour le secteur (+174%) ; cible des analystes +13% vs cours actuel. Écart plafonné dans le calcul.
+10,1,SAIC,SAIC,Défense,0.7,Favorable,Nouvelles neutres ; cours +41% sur 6 mois ; multiple 13.0 vs 22.8 pour le secteur (+75%) ; cible des analystes +15% vs cours actuel. Écart plafonné dans le calcul.
+11,4,OXY,Occidental,Énergie,0.7,Favorable,Nouvelles neutres ; cours -1% sur 6 mois ; multiple 4.6 vs 7.2 pour le secteur (+56%) ; cible des analystes +34% vs cours actuel. Écart plafonné dans le calcul.
+12,5,AVGO,Broadcom,Technologie,0.68,Favorable,Nouvelles neutres ; cours +5% sur 6 mois ; multiple 12.7 vs 18.2 pour le secteur (+43%) ; cible des analystes +26% vs cours actuel. Écart plafonné dans le calcul.
+13,2,LMT,Lockheed Martin,Défense,0.68,Favorable,Nouvelles positives ; cours +23% sur 6 mois ; multiple 18.0 vs 22.8 pour le secteur (+26%) ; cible des analystes +6% vs cours actuel.
+14,5,TVE.TO,Tamarack Valley,Énergie,0.68,Favorable,Nouvelles neutres ; cours -5% sur 6 mois ; multiple 5.5 vs 7.2 pour le secteur (+31%) ; cible des analystes +41% vs cours actuel. Écart plafonné dans le calcul.
+15,6,BTE.TO,Baytex,Énergie,0.68,Favorable,Nouvelles neutres ; cours -5% sur 6 mois ; multiple 3.7 vs 7.2 pour le secteur (+92%) ; cible des analystes +56% vs cours actuel. Écart plafonné dans le calcul.
+16,3,CGY.TO,Calian,Défense,0.67,Favorable,Nouvelles neutres ; cours -6% sur 6 mois ; multiple 13.7 vs 22.8 pour le secteur (+66%) ; cible des analystes +38% vs cours actuel. Écart plafonné dans le calcul.
+17,4,LDOS,Leidos,Défense,0.66,Favorable,Nouvelles neutres ; cours +31% sur 6 mois ; multiple 11.8 vs 22.8 pour le secteur (+93%) ; cible des analystes +11% vs cours actuel. Écart plafonné dans le calcul.
+18,3,EDV.TO,Endeavour,Mines,0.66,Favorable,Nouvelles neutres ; cours -9% sur 6 mois ; multiple 5.5 vs 10.0 pour le secteur (+81%) ; cible des analystes +32% vs cours actuel. Écart plafonné dans le calcul.
+19,4,ABX.TO,Barrick,Mines,0.64,Favorable,Nouvelles neutres ; cours -6% sur 6 mois ; multiple 6.7 vs 10.0 pour le secteur (+50%) ; cible des analystes +28% vs cours actuel. Écart plafonné dans le calcul.
+20,7,COP,ConocoPhillips,Énergie,0.64,Favorable,Nouvelles neutres ; cours +23% sur 6 mois ; multiple 5.6 vs 7.2 pour le secteur (+29%) ; cible des analystes +14% vs cours actuel.
+21,6,GIB-A.TO,CGI,Technologie,0.61,Favorable,Nouvelles neutres ; cours +36% sur 6 mois ; multiple 11.3 vs 18.2 pour le secteur (+61%) ; cible des analystes +6% vs cours actuel. Écart plafonné dans le calcul.
+22,1,BAC,Bank of America,Finance,0.6,Favorable,Nouvelles neutres ; cours -19% sur 6 mois ; multiple 11.0 vs 16.6 pour le secteur (+51%) ; cible des analystes +31% vs cours actuel. Écart plafonné dans le calcul.
+23,7,CSU.TO,Constellation Software,Technologie,0.6,Favorable,Nouvelles neutres ; cours -0% sur 6 mois ; multiple 14.9 vs 18.2 pour le secteur (+22%) ; cible des analystes +52% vs cours actuel. Écart plafonné dans le calcul.
+24,5,TXT,Textron,Défense,0.59,Favorable,Nouvelles neutres ; cours -5% sur 6 mois ; multiple 11.6 vs 22.8 pour le secteur (+96%) ; cible des analystes +21% vs cours actuel. Écart plafonné dans le calcul.
+25,6,HII,Huntington Ingalls,Défense,0.59,Favorable,Nouvelles neutres ; cours +12% sur 6 mois ; multiple 15.0 vs 22.8 pour le secteur (+51%) ; cible des analystes +13% vs cours actuel. Écart plafonné dans le calcul.
+26,5,K.TO,Kinross,Mines,0.58,Favorable,Nouvelles neutres ; cours -25% sur 6 mois ; multiple 5.5 vs 10.0 pour le secteur (+81%) ; cible des analystes +81% vs cours actuel. Écart plafonné dans le calcul.
+27,8,EOG,EOG Resources,Énergie,0.57,Favorable,Nouvelles neutres ; cours +9% sur 6 mois ; multiple 4.7 vs 7.2 pour le secteur (+52%) ; cible des analystes +13% vs cours actuel. Écart plafonné dans le calcul.
+28,8,LSPD.TO,Lightspeed,Technologie,0.57,Favorable,Nouvelles neutres ; cours -0% sur 6 mois ; multiple 9.6 vs 18.2 pour le secteur (+91%) ; cible des analystes +17% vs cours actuel. Écart plafonné dans le calcul.
+29,2,JPM,JPMorgan,Finance,0.56,Favorable,Nouvelles neutres ; cours -8% sur 6 mois ; multiple 12.6 vs 16.6 pour le secteur (+32%) ; cible des analystes +20% vs cours actuel. Écart plafonné dans le calcul.
+30,9,NVDA,Nvidia,Technologie,0.55,Favorable,Nouvelles neutres ; cours -30% sur 6 mois ; multiple 8.5 vs 18.2 pour le secteur (+115%) ; cible des analystes +64% vs cours actuel. Écart plafonné dans le calcul.
+31,3,FFH.TO,Fairfax,Finance,0.53,Favorable,Nouvelles neutres ; cours +31% sur 6 mois ; multiple 11.1 vs 16.6 pour le secteur (+50%) ; cible des analystes -2% vs cours actuel. Écart plafonné dans le calcul.
+32,9,PEY.TO,Peyto,Énergie,0.52,Favorable,Nouvelles neutres ; cours +0% sur 6 mois ; multiple 5.1 vs 7.2 pour le secteur (+42%) ; cible des analystes +12% vs cours actuel. Écart plafonné dans le calcul.
+33,7,GD,General Dynamics,Défense,0.52,Favorable,Nouvelles positives ; cours +8% sur 6 mois ; multiple 19.4 vs 22.8 pour le secteur (+18%) ; cible des analystes +10% vs cours actuel.
+34,4,GS,Goldman Sachs,Finance,0.51,Favorable,Nouvelles neutres ; cours -25% sur 6 mois ; multiple 11.8 vs 16.6 pour le secteur (+40%) ; cible des analystes +24% vs cours actuel. Écart plafonné dans le calcul.
+35,6,EQX.TO,Equinox Gold,Mines,0.5,Favorable,Nouvelles neutres ; cours -4% sur 6 mois ; multiple 8.6 vs 10.0 pour le secteur (+17%) ; cible des analystes +80% vs cours actuel. Écart plafonné dans le calcul.
+36,7,CS.TO,Capstone Copper,Mines,0.5,Favorable,Nouvelles neutres ; cours -35% sur 6 mois ; multiple 7.9 vs 10.0 pour le secteur (+26%) ; cible des analystes +85% vs cours actuel. Écart plafonné dans le calcul.
+37,8,BAH,Booz Allen Hamilton,Défense,0.48,Favorable,Nouvelles neutres ; cours +66% sur 6 mois ; multiple 15.9 vs 22.8 pour le secteur (+44%) ; cible des analystes -7% vs cours actuel. Écart plafonné dans le calcul.
+38,9,CACI,CACI International,Défense,0.48,Favorable,Nouvelles neutres ; cours +53% sur 6 mois ; multiple 18.8 vs 22.8 pour le secteur (+21%) ; cible des analystes +5% vs cours actuel.
+39,10,TSM,TSMC,Technologie,0.47,Favorable,Nouvelles neutres ; cours -20% sur 6 mois ; multiple 15.2 vs 18.2 pour le secteur (+20%) ; cible des analystes +69% vs cours actuel. Écart plafonné dans le calcul.
+40,8,TECK-B.TO,Teck,Mines,0.46,Favorable,Nouvelles négatives ; cours -18% sur 6 mois ; multiple 5.5 vs 10.0 pour le secteur (+83%) ; cible des analystes +31% vs cours actuel. Écart plafonné dans le calcul.
+41,5,MS,Morgan Stanley,Finance,0.44,Favorable,Nouvelles neutres ; cours -26% sur 6 mois ; multiple 13.3 vs 16.6 pour le secteur (+25%) ; cible des analystes +25% vs cours actuel.
+42,6,BNS.TO,Scotia,Finance,0.37,Favorable,Nouvelles neutres ; cours -6% sur 6 mois ; multiple 14.0 vs 16.6 pour le secteur (+19%) ; cible des analystes +14% vs cours actuel.
+43,11,GOOGL,Alphabet,Technologie,0.36,Favorable,Nouvelles positives ; cours -16% sur 6 mois ; multiple 18.4 vs 18.2 pour le secteur (-1%) ; cible des analystes +35% vs cours actuel. Écart plafonné dans le calcul.
+44,10,CNQ.TO,Canadian Natural,Énergie,0.34,Favorable,Nouvelles neutres ; cours +13% sur 6 mois ; multiple 6.5 vs 7.2 pour le secteur (+10%) ; cible des analystes +14% vs cours actuel.
+45,9,HBM.TO,Hudbay,Mines,0.34,Favorable,Nouvelles neutres ; cours -25% sur 6 mois ; multiple 8.9 vs 10.0 pour le secteur (+13%) ; cible des analystes +60% vs cours actuel. Écart plafonné dans le calcul.
+46,12,META,Meta,Technologie,0.33,Favorable,Nouvelles positives ; cours +30% sur 6 mois ; multiple 20.0 vs 18.2 pour le secteur (-9%) ; cible des analystes +15% vs cours actuel.
+47,7,CM.TO,CIBC,Finance,0.33,Favorable,Nouvelles neutres ; cours -7% sur 6 mois ; multiple 14.2 vs 16.6 pour le secteur (+17%) ; cible des analystes +14% vs cours actuel.
+48,10,DPM.TO,DPM Metals,Mines,0.29,Favorable,Nouvelles neutres ; cours -5% sur 6 mois ; multiple 9.8 vs 10.0 pour le secteur (+2%) ; cible des analystes +55% vs cours actuel. Écart plafonné dans le calcul.
+49,10,NOC,Northrop Grumman,Défense,0.29,Favorable,Nouvelles négatives ; cours +13% sur 6 mois ; multiple 18.7 vs 22.8 pour le secteur (+22%) ; cible des analystes +9% vs cours actuel.
+50,11,MAL.TO,Magellan Aerospace,Défense,0.29,Favorable,Nouvelles neutres ; cours +28% sur 6 mois ; multiple 22.9 vs 22.8 pour le secteur (-1%) ; cible des analystes +16% vs cours actuel.
+51,8,IGM.TO,IGM,Finance,0.27,Favorable,Nouvelles neutres ; cours +10% sur 6 mois ; multiple 14.8 vs 16.6 pour le secteur (+12%) ; cible des analystes +6% vs cours actuel.
+52,9,BMO.TO,BMO,Finance,0.25,Favorable,Nouvelles positives ; cours -14% sur 6 mois ; multiple 16.6 vs 16.6 pour le secteur (+0%) ; cible des analystes +17% vs cours actuel.
+53,12,LHX,L3Harris,Défense,0.24,Neutre,Nouvelles négatives ; cours -7% sur 6 mois ; multiple 19.3 vs 22.8 pour le secteur (+18%) ; cible des analystes +18% vs cours actuel.
+54,13,MSFT,Microsoft,Technologie,0.23,Neutre,Nouvelles négatives ; cours +23% sur 6 mois ; multiple 18.7 vs 18.2 pour le secteur (-2%) ; cible des analystes +38% vs cours actuel. Écart plafonné dans le calcul.
+55,11,ELD.TO,Eldorado,Mines,0.2,Neutre,Nouvelles neutres ; cours -7% sur 6 mois ; multiple 10.5 vs 10.0 pour le secteur (-5%) ; cible des analystes +37% vs cours actuel. Écart plafonné dans le calcul.
+56,10,TD.TO,Banque TD,Finance,0.18,Neutre,Nouvelles neutres ; cours -8% sur 6 mois ; multiple 15.6 vs 16.6 pour le secteur (+7%) ; cible des analystes +14% vs cours actuel.
+57,13,BBD-B.TO,Bombardier,Défense,0.18,Neutre,Nouvelles positives ; cours +9% sur 6 mois ; multiple 24.2 vs 22.8 pour le secteur (-6%) ; cible des analystes +6% vs cours actuel.
+58,12,LUN.TO,Lundin Mining,Mines,0.17,Neutre,Nouvelles neutres ; cours -25% sur 6 mois ; multiple 10.0 vs 10.0 pour le secteur (+0%) ; cible des analystes +48% vs cours actuel. Écart plafonné dans le calcul.
+59,13,NTR.TO,Nutrien,Mines,0.17,Neutre,Nouvelles neutres ; cours +10% sur 6 mois ; multiple 10.5 vs 10.0 pour le secteur (-5%) ; cible des analystes +19% vs cours actuel.
+60,11,MFC.TO,Manuvie,Finance,0.16,Neutre,Nouvelles neutres ; cours +2% sur 6 mois ; multiple 16.5 vs 16.6 pour le secteur (+1%) ; cible des analystes +14% vs cours actuel.
+61,14,TDG,TransDigm,Défense,0.13,Neutre,Nouvelles neutres ; cours -0% sur 6 mois ; multiple 22.6 vs 22.8 pour le secteur (+0%) ; cible des analystes +13% vs cours actuel.
+62,12,RY.TO,Banque Royale,Finance,0.13,Neutre,Nouvelles neutres ; cours -9% sur 6 mois ; multiple 16.3 vs 16.6 pour le secteur (+2%) ; cible des analystes +15% vs cours actuel.
+63,15,DRS,Leonardo DRS,Défense,0.13,Neutre,Nouvelles neutres ; cours -18% sur 6 mois ; multiple 24.3 vs 22.8 pour le secteur (-6%) ; cible des analystes +38% vs cours actuel. Écart plafonné dans le calcul.
+64,16,MDA.TO,MDA Space,Défense,0.11,Neutre,Nouvelles neutres ; cours -14% sur 6 mois ; multiple 24.9 vs 22.8 pour le secteur (-9%) ; cible des analystes +32% vs cours actuel. Écart plafonné dans le calcul.
+65,11,CVX,Chevron,Énergie,0.1,Neutre,Nouvelles négatives ; cours +18% sur 6 mois ; multiple 7.2 vs 7.2 pour le secteur (+0%) ; cible des analystes +16% vs cours actuel.
+66,17,AVAV,AeroVironment,Défense,0.1,Neutre,Nouvelles positives ; cours -8% sur 6 mois ; multiple 29.7 vs 22.8 pour le secteur (-23%) ; cible des analystes +46% vs cours actuel. Écart plafonné dans le calcul.
+67,14,AEM.TO,Agnico Eagle,Mines,0.09,Neutre,Nouvelles neutres ; cours +8% sur 6 mois ; multiple 11.2 vs 10.0 pour le secteur (-11%) ; cible des analystes +20% vs cours actuel.
+68,15,AGI.TO,Alamos,Mines,0.08,Neutre,Nouvelles neutres ; cours -9% sur 6 mois ; multiple 11.5 vs 10.0 pour le secteur (-13%) ; cible des analystes +49% vs cours actuel. Écart plafonné dans le calcul.
+69,13,NA.TO,Banque Nationale,Finance,0.08,Neutre,Nouvelles neutres ; cours -8% sur 6 mois ; multiple 16.4 vs 16.6 pour le secteur (+1%) ; cible des analystes +10% vs cours actuel.
+70,12,POU.TO,Paramount,Énergie,0.07,Neutre,Nouvelles neutres ; cours +12% sur 6 mois ; multiple 9.0 vs 7.2 pour le secteur (-20%) ; cible des analystes +28% vs cours actuel.
+71,14,BAM.TO,Brookfield Asset Mgmt,Finance,0.05,Neutre,Nouvelles neutres ; cours +11% sur 6 mois ; multiple 18.1 vs 16.6 pour le secteur (-8%) ; cible des analystes +10% vs cours actuel.
+72,15,IFC.TO,Intact,Finance,0.04,Neutre,Nouvelles neutres ; cours +0% sur 6 mois ; multiple 17.4 vs 16.6 pour le secteur (-5%) ; cible des analystes +10% vs cours actuel.
+73,18,RTX,RTX,Défense,0.03,Neutre,Nouvelles neutres ; cours +12% sur 6 mois ; multiple 24.9 vs 22.8 pour le secteur (-9%) ; cible des analystes +9% vs cours actuel.
+74,13,XOM,Exxon Mobil,Énergie,0.03,Neutre,Nouvelles neutres ; cours +14% sur 6 mois ; multiple 8.4 vs 7.2 pour le secteur (-15%) ; cible des analystes +15% vs cours actuel.
+75,16,MA,Mastercard,Finance,-0.01,Neutre,Nouvelles positives ; cours +38% sur 6 mois ; multiple 34.3 vs 16.6 pour le secteur (-52%) ; cible des analystes +9% vs cours actuel. Écart plafonné dans le calcul.
+76,16,GMIN.TO,G Mining,Mines,-0.01,Neutre,Nouvelles neutres ; cours +18% sur 6 mois ; multiple 27.6 vs 10.0 pour le secteur (-64%) ; cible des analystes +42% vs cours actuel. Écart plafonné dans le calcul.
+77,19,BWXT,BWX Technologies,Défense,-0.02,Neutre,Nouvelles neutres ; cours -33% sur 6 mois ; multiple 26.1 vs 22.8 pour le secteur (-13%) ; cible des analystes +40% vs cours actuel. Écart plafonné dans le calcul.
+78,20,KTOS,Kratos Defense,Défense,-0.02,Neutre,Nouvelles positives ; cours -33% sur 6 mois ; multiple 30.1 vs 22.8 pour le secteur (-24%) ; cible des analystes +109% vs cours actuel. Écart plafonné dans le calcul.
+79,21,CAE.TO,CAE,Défense,-0.03,Neutre,Nouvelles neutres ; cours +21% sur 6 mois ; multiple 27.7 vs 22.8 pour le secteur (-18%) ; cible des analystes +10% vs cours actuel.
+80,17,SLF.TO,Sun Life,Finance,-0.04,Neutre,Nouvelles neutres ; cours -11% sur 6 mois ; multiple 18.2 vs 16.6 pour le secteur (-9%) ; cible des analystes +13% vs cours actuel.
+81,14,AMZN,Amazon,Technologie,-0.05,Neutre,Nouvelles neutres ; cours +17% sur 6 mois ; multiple 24.2 vs 18.2 pour le secteur (-25%) ; cible des analystes +20% vs cours actuel.
+82,18,IAG.TO,iA Groupe financier,Finance,-0.06,Neutre,Nouvelles neutres ; cours +14% sur 6 mois ; multiple 19.8 vs 16.6 pour le secteur (-16%) ; cible des analystes +9% vs cours actuel.
+83,17,WPM.TO,Wheaton,Mines,-0.06,Neutre,Nouvelles neutres ; cours +18% sur 6 mois ; multiple 30.4 vs 10.0 pour le secteur (-67%) ; cible des analystes +25% vs cours actuel. Écart plafonné dans le calcul.
+84,18,OR.TO,OR Royalties,Mines,-0.09,Neutre,Nouvelles neutres ; cours +8% sur 6 mois ; multiple 27.1 vs 10.0 pour le secteur (-63%) ; cible des analystes +27% vs cours actuel. Écart plafonné dans le calcul.
+85,19,GWO.TO,Great-West,Finance,-0.1,Neutre,Nouvelles neutres ; cours +7% sur 6 mois ; multiple 18.9 vs 16.6 pour le secteur (-12%) ; cible des analystes +3% vs cours actuel.
+86,22,HWM,Howmet Aerospace,Défense,-0.1,Neutre,Nouvelles positives ; cours -10% sur 6 mois ; multiple 36.2 vs 22.8 pour le secteur (-37%) ; cible des analystes +20% vs cours actuel. Écart plafonné dans le calcul.
+87,20,POW.TO,Power Corporation,Finance,-0.11,Neutre,Nouvelles neutres ; cours +9% sur 6 mois ; multiple 20.6 vs 16.6 pour le secteur (-20%) ; cible des analystes +10% vs cours actuel.
+88,14,IMO.TO,Imperial Oil,Énergie,-0.11,Neutre,Nouvelles neutres ; cours +3% sur 6 mois ; multiple 7.8 vs 7.2 pour le secteur (-8%) ; cible des analystes -3% vs cours actuel.
+89,15,SLB,SLB,Énergie,-0.11,Neutre,Nouvelles neutres ; cours -3% sur 6 mois ; multiple 10.4 vs 7.2 pour le secteur (-31%) ; cible des analystes +33% vs cours actuel. Écart plafonné dans le calcul.
+90,15,AMD,AMD,Technologie,-0.13,Neutre,Nouvelles neutres ; cours -6% sur 6 mois ; multiple 29.1 vs 18.2 pour le secteur (-37%) ; cible des analystes +32% vs cours actuel. Écart plafonné dans le calcul.
+91,16,AAPL,Apple,Technologie,-0.15,Neutre,Nouvelles positives ; cours +16% sur 6 mois ; multiple 31.9 vs 18.2 pour le secteur (-43%) ; cible des analystes +2% vs cours actuel. Écart plafonné dans le calcul.
+92,16,TPZ.TO,Topaz,Énergie,-0.16,Neutre,Nouvelles neutres ; cours -7% sur 6 mois ; multiple 13.6 vs 7.2 pour le secteur (-47%) ; cible des analystes +27% vs cours actuel. Écart plafonné dans le calcul.
+93,21,X.TO,Groupe TMX,Finance,-0.18,Neutre,Nouvelles neutres ; cours +36% sur 6 mois ; multiple 30.1 vs 16.6 pour le secteur (-45%) ; cible des analystes +7% vs cours actuel. Écart plafonné dans le calcul.
+94,23,CW,Curtiss-Wright,Défense,-0.19,Neutre,Nouvelles neutres ; cours -34% sur 6 mois ; multiple 28.1 vs 22.8 pour le secteur (-19%) ; cible des analystes +22% vs cours actuel.
+95,17,ENB.TO,Enbridge,Énergie,-0.2,Neutre,Nouvelles positives ; cours -11% sur 6 mois ; multiple 15.8 vs 7.2 pour le secteur (-54%) ; cible des analystes +11% vs cours actuel. Écart plafonné dans le calcul.
+96,22,V,Visa,Finance,-0.21,Neutre,Nouvelles neutres ; cours +34% sur 6 mois ; multiple 34.8 vs 16.6 pour le secteur (-52%) ; cible des analystes +4% vs cours actuel. Écart plafonné dans le calcul.
+97,18,TRP.TO,TC Energy,Énergie,-0.21,Neutre,Nouvelles positives ; cours -1% sur 6 mois ; multiple 17.1 vs 7.2 pour le secteur (-58%) ; cible des analystes +5% vs cours actuel. Écart plafonné dans le calcul.
+98,17,KXS.TO,Kinaxis,Technologie,-0.21,Neutre,Nouvelles neutres ; cours +66% sur 6 mois ; multiple 32.3 vs 18.2 pour le secteur (-43%) ; cible des analystes +4% vs cours actuel. Écart plafonné dans le calcul.
+99,19,FNV.TO,Franco-Nevada,Mines,-0.21,Neutre,Nouvelles neutres ; cours +20% sur 6 mois ; multiple 31.5 vs 10.0 pour le secteur (-68%) ; cible des analystes +9% vs cours actuel. Écart plafonné dans le calcul.
+100,18,ASML,ASML,Technologie,-0.21,Neutre,Nouvelles négatives ; cours -23% sur 6 mois ; multiple 22.4 vs 18.2 pour le secteur (-19%) ; cible des analystes +44% vs cours actuel. Écart plafonné dans le calcul.
+101,23,EQB.TO,EQB,Finance,-0.22,Neutre,Nouvelles neutres ; cours -16% sur 6 mois ; multiple 130.0 vs 16.6 pour le secteur (-87%) ; cible des analystes +26% vs cours actuel. Écart plafonné dans le calcul.
+102,24,DFY.TO,Definity,Finance,-0.23,Neutre,Nouvelles neutres ; cours -1% sur 6 mois ; multiple 36.9 vs 16.6 pour le secteur (-55%) ; cible des analystes +18% vs cours actuel. Écart plafonné dans le calcul.
+103,20,FM.TO,First Quantum,Mines,-0.24,Neutre,Nouvelles neutres ; cours -28% sur 6 mois ; multiple 14.9 vs 10.0 pour le secteur (-33%) ; cible des analystes +77% vs cours actuel. Écart plafonné dans le calcul.
+104,21,LUG.TO,Lundin Gold,Mines,-0.24,Neutre,Nouvelles neutres ; cours +28% sur 6 mois ; multiple 14.1 vs 10.0 pour le secteur (-29%) ; cible des analystes +0% vs cours actuel.
+105,22,IVN.TO,Ivanhoe,Mines,-0.25,Défavorable,Nouvelles neutres ; cours -44% sur 6 mois ; multiple 91.0 vs 10.0 pour le secteur (-89%) ; cible des analystes +94% vs cours actuel. Écart plafonné dans le calcul.
+106,23,CCO.TO,Cameco,Mines,-0.25,Défavorable,Nouvelles neutres ; cours -37% sur 6 mois ; multiple 55.0 vs 10.0 pour le secteur (-82%) ; cible des analystes +65% vs cours actuel. Écart plafonné dans le calcul.
+107,19,KEY.TO,Keyera,Énergie,-0.29,Défavorable,Nouvelles neutres ; cours -3% sur 6 mois ; multiple 23.3 vs 7.2 pour le secteur (-69%) ; cible des analystes +12% vs cours actuel. Écart plafonné dans le calcul.
+108,24,MRCY,Mercury Systems,Défense,-0.3,Défavorable,Nouvelles neutres ; cours -21% sur 6 mois ; multiple 36.6 vs 22.8 pour le secteur (-38%) ; cible des analystes +21% vs cours actuel. Écart plafonné dans le calcul.
+109,25,BN.TO,Brookfield,Finance,-0.3,Défavorable,Nouvelles neutres ; cours -3% sur 6 mois ; multiple 42.9 vs 16.6 pour le secteur (-61%) ; cible des analystes +12% vs cours actuel. Écart plafonné dans le calcul.
+110,19,BB.TO,BlackBerry,Technologie,-0.32,Défavorable,Nouvelles positives ; cours +51% sur 6 mois ; multiple 55.6 vs 18.2 pour le secteur (-67%) ; cible des analystes -22% vs cours actuel. Écart plafonné dans le calcul.
+111,20,PLTR,Palantir,Technologie,-0.32,Défavorable,Nouvelles négatives ; cours +78% sur 6 mois ; multiple 79.6 vs 18.2 pour le secteur (-77%) ; cible des analystes +8% vs cours actuel. Écart plafonné dans le calcul.
+112,20,PPL.TO,Pembina,Énergie,-0.33,Défavorable,Nouvelles neutres ; cours +12% sur 6 mois ; multiple 16.1 vs 7.2 pour le secteur (-55%) ; cible des analystes +1% vs cours actuel. Écart plafonné dans le calcul.
+113,21,SHOP.TO,Shopify,Technologie,-0.36,Défavorable,Nouvelles neutres ; cours +67% sur 6 mois ; multiple 69.1 vs 18.2 pour le secteur (-74%) ; cible des analystes -11% vs cours actuel. Écart plafonné dans le calcul.
 ,,PAAS.TO,Pan American Silver,Mines,,Données manquantes,Manquant : analystes.
 ,,TXG.TO,Torex,Mines,,Données manquantes,Manquant : cours.
 ,,TOU.TO,Tourmaline,Énergie,,Données manquantes,Manquant : valorisation.
